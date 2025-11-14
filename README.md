@@ -1,10 +1,25 @@
-- 👋 Hi, I’m @meerhwebdev
-- 👀 I’m interested in React, react native and node js and python
-- 🌱 I’m currently learning Web designing and development 
-- 💞️ I’m looking to collaborate on freelancing 
-- 📫 How to reach me you can email me, on my personal address meerh227@gmail.com 
+# 👋 Hi, I’m **Meer Hamza (@meerhwebdev)**  
+I’m a full-stack and systems-minded developer who enjoys building things end-to-end — from polished front-end apps to deep Rust/WASM internals.
 
-<!---
-meerhwebdev/meerhwebdev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 👀 Interests  
+- Modern JavaScript frameworks: **React**, **Next.js**, **React Native**, **Angular**  
+- **Node.js**, Express, MongoDB  
+- **Rust**, WebAssembly, systems programming  
+- Peer-to-peer communication, WebRTC, security, and performance-oriented engineering
+
+## 🌱 Currently Learning / Working On  
+- Advanced **web design & front-end architecture**  
+- **Rust-based projects**, including:
+  - WebAssembly applications  
+  - Local-only password manager  
+  - File compression algorithms (Huffman, LZW, Arithmetic, BWT)  
+  - Custom Git/HTTP server  
+- **P2P communication tools**, QR-based signaling, offline-first apps
+
+## 💼 Looking to Collaborate On  
+- Freelancing projects  
+- Rust, WebRTC, or MERN-stack projects  
+- Projects that push boundaries or explore new technologies
+
+## 📫 Contact  
+- **Email:** meerh227@gmail.com
